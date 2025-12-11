@@ -1,0 +1,181 @@
+/* MAIN CONTAINER */
+.home {
+  width: 100%;
+  background: #f8f8f8;
+}
+
+.banner {
+  width: 100%;
+  height: 450px; /* set desired height */
+  background-size: cover;       /* scale image to cover div */
+  background-position: center;  /* center the image */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px black;
+}
+
+/* TOP BANNER */
+.top-banner {
+  background: url("https://images.unsplash.com/photo-1555992336-03a23c2d5f59")
+    center/cover no-repeat;
+  height: 350px;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  display: flex;
+}
+
+.search-bar input {
+  padding: 12px;
+  width: 350px;
+  border: none;
+  outline: none;
+  border-radius: 5px 0 0 5px;
+  font-size: 16px;
+}
+
+.search-bar button {
+  padding: 12px 20px;
+  border: none;
+  background-color: #e23744;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+}
+
+/* PROMO BANNER */
+.promo-banner {
+  margin: 30px auto;
+  width: 70%;
+  height: 280px;
+  background: white;
+  border-radius: 10px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.promo-banner img {
+  width: 40%;
+  object-fit: cover;
+}
+
+.promo-text {
+  padding: 25px;
+}
+
+.promo-text h2 {
+  margin: 0;
+}
+
+.sub {
+  color: #777;
+}
+
+/* QUICK SEARCHES */
+.quick-section {
+  padding: 30px 40px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.category-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.category-card:hover {
+  transform: scale(1.03);
+}
+
+.category-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.category-card h3 {
+  margin: 10px;
+  font-size: 18px;
+  text-align: center;
+}
+/* SEARCH CONTAINER */
+.search-container {
+  display: flex;
+  width: 100%;
+  margin: 20px auto;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  gap: 10px;
+  align-items: center;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+}
+
+.location-select {
+  padding: 10px;
+  font-size: 16px;
+  width: 230px;
+  border: 1px solid #ccc;
+  color: #333;
+  border-radius: 6px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  color: #333;
+}
+
+.search-btn {
+  padding: 12px 20px;
+  background: #e23744; /* Zomato red */
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+/* You can add this to your HomePage.css */
+.restaurant-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.restaurant-card-link:hover .restaurant-card {
+  background-color: #f8f9fa; /* Optional: Add a hover effect */
+}

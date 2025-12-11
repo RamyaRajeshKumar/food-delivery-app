@@ -1,0 +1,331 @@
+/* OrderDetail.css */
+.order-detail-page {
+  min-height: 100vh;
+  background: #f8f8f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.order-detail-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.order-title {
+  font-size: 2rem;
+  color: #1c1c1c;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.order-subtitle {
+  color: #696969;
+  font-size: 1.1rem;
+}
+
+.order-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Order Timeline */
+.order-timeline {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.timeline-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 20px;
+}
+
+.timeline-steps::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #e8e8e8;
+  z-index: 1;
+}
+
+.timeline-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  flex: 1;
+}
+
+.step-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.step-icon.active {
+  background: #48c479;
+  color: white;
+}
+
+.step-icon.completed {
+  background: #48c479;
+  color: white;
+}
+
+.step-label {
+  font-size: 0.9rem;
+  color: #696969;
+  text-align: center;
+  font-weight: 500;
+}
+
+.step-label.active {
+  color: #48c479;
+}
+
+.step-label.completed {
+  color: #48c479;
+}
+
+/* Order Content */
+.order-content {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 30px;
+}
+
+/* Order Items */
+.order-items-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-item:last-child {
+  border-bottom: none;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 1.1rem;
+  color: #1c1c1c;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.item-description {
+  color: #696969;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.item-price {
+  color: #e23744;
+  font-weight: 600;
+}
+
+.item-quantity {
+  color: #696969;
+  font-size: 0.9rem;
+}
+
+.item-total {
+  font-weight: 600;
+  color: #1c1c1c;
+  font-size: 1.1rem;
+}
+
+/* Order Summary */
+.order-summary-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  color: #696969;
+}
+
+.summary-row.total {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1c1c1c;
+  border-top: 1px solid #e8e8e8;
+  padding-top: 15px;
+  margin-top: 10px;
+}
+
+/* Delivery Info */
+.delivery-info-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.info-group {
+  margin-bottom: 20px;
+}
+
+.info-group:last-child {
+  margin-bottom: 0;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #696969;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.info-value {
+  color: #1c1c1c;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Restaurant Info */
+.restaurant-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #f8f8f8;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.restaurant-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: white;
+  font-weight: 600;
+}
+
+.restaurant-details h3 {
+  font-size: 1.2rem;
+  color: #1c1c1c;
+  margin-bottom: 5px;
+}
+
+.restaurant-details p {
+  color: #696969;
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+/* Help Section */
+.help-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.help-section h3 {
+  color: #1c1c1c;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .order-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .order-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .order-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .timeline-steps {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .timeline-steps::before {
+    display: none;
+  }
+  
+  .timeline-step {
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .step-icon {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .order-detail-container {
+    padding: 20px 15px;
+  }
+  
+  .order-title {
+    font-size: 1.5rem;
+  }
+  
+  .order-item {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .restaurant-info {
+    flex-direction: column;
+    text-align: center;
+  }
+}

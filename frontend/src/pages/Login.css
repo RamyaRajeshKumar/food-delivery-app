@@ -1,0 +1,6 @@
+.login-page .card { border-radius: 8px; }
+.login-page .card-title { font-weight: 600; }
+
+@media (max-width: 576px) {
+  .login-page { padding: 0 12px; }
+}
